@@ -19,8 +19,8 @@ Consider:
 
 ## Back-end
 * User Authentication and Login - 
-* Node.js
+* Node.js / Express?
+* Java / Spring MVC?
 
 ## Hosting
-
 * Azure?
