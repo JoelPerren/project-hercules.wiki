@@ -1,26 +1,15 @@
 # Software Stack
 
-M(ongo)E(xpress)R(eact)N(ode.js)?
+I've chosen to use the MERN (MongoDB, Express, React, Nodejs) stack for this project as I have some familiarality with React and while there are a million different options I feel it is best to just choose one and build it out.
 
-## Database
-https://www.infoworld.com/article/3268871/how-to-choose-the-right-type-of-database-for-your-enterprise.html
+> TO DO: Reflect on this choice at the end. What was good, what was bad? Did anything end up taking a long time and make you wish you had used a different stack?
 
-SQL, document, key:value, columnm graph...
+## Setting up a MERN stack
+* https://www.positronx.io/react-mern-stack-crud-app-tutorial/ (Jan 2020)
+* https://www.digitalocean.com/community/tutorials/getting-started-with-the-mern-stack (Dec 2019)
+* https://alligator.io/react/mern-stack-intro/ (Mar 2018)
 
-Wger workout manager [appears to use an SQL database](https://wger.de/static/images/api/db-all.svg).
 
-Consider:
-* SQLite (SQL)
-* MongoDB (Document)
 
-## Front-end
-* React
-* Webpack
 
-## Back-end
-* User Authentication and Login - 
-* Node.js / Express?
-* Java / Spring MVC?
 
-## Hosting
-* Azure?
