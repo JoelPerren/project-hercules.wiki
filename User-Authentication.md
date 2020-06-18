@@ -7,3 +7,5 @@ This is by far the best tutorial I have found so far:
 
 https://zachgoll.github.io/blog/2019/choosing-authentication-strategy/
 
+https://hasura.io/blog/best-practices-of-using-jwt-with-graphql/#login
+
